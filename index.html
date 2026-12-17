@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GOWRI | BCA Student Portfolio</title>
+  <meta name="description" content="Portfolio of a BCA first-year student: skills, achievements, projects and certifications.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="nav__logo" aria-label="Go to top">&lt;<span>G</span>/&gt;</a>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#home" class="nav__link">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#achievements" class="nav__link">Achievements</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#certifications" class="nav__link">Certifications</a></li>
+        <li><a href="#activities" class="nav__link">Activities</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to light mode">☀</button>
+        <button class="icon-btn nav__burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <!-- Floating programming symbols (decoration only) -->
+      <div class="hero__floaters" aria-hidden="true">
+        <span style="--x:8%;  --y:22%; --d:0s">{ }</span>
+        <span style="--x:20%; --y:75%; --d:1.5s">&lt;/&gt;</span>
+        <span style="--x:46%; --y:12%; --d:3s">;</span>
+        <span style="--x:90%; --y:30%; --d:2s">#include</span>
+        <span style="--x:72%; --y:82%; --d:4s">print()</span>
+        <span style="--x:58%; --y:55%; --d:5s">=&gt;</span>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="hero__hello">Hi, I'm</p>
+          <h1 class="hero__name">GOWRI</h1>
+          <p class="hero__role">BCA 1st-Year Student &middot; <span id="typing" class="typing"></span><span class="caret" aria-hidden="true"></span></p>
+          <p class="hero__college">Jain University</p>
+          <p class="hero__intro">An enthusiastic BCA student passionate about programming, technology, problem-solving, and building creative digital solutions. Currently exploring the world of computer science and developing practical skills through projects and continuous learning.</p>
+
+          <div class="hero__buttons">
+            <a href="resume.pdf" class="btn btn--primary" download id="resume-btn">Download Resume</a>
+            <a href="#projects" class="btn btn--ghost">View My Projects</a>
+          </div>
+
+          <div class="hero__social">
+            <a href="https://github.com/your-username" target="_blank" rel="noopener" class="social-link">GitHub</a>
+            <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener" class="social-link">LinkedIn</a>
+          </div>
+        </div>
+
+        <!-- Profile photo placeholder inside a small "code editor" window -->
+        <div class="hero__visual">
+          <div class="window">
+            <div class="window__bar"><i></i><i></i><i></i><span>student.js</span></div>
+            <div class="window__body">
+              <img id="profile-photo" class="window__photo" alt="Profile photo placeholder. Replace with your own photo." width="160" height="160">
+              <pre class="window__code"><code><span class="c-k">const</span> student = {
+  course: <span class="c-s">"BCA"</span>,
+  year: <span class="c-n">1</span>,
+  learning: [<span class="c-s">"C"</span>, <span class="c-s">"Python"</span>, <span class="c-s">"Web"</span>],
+  curious: <span class="c-n">true</span>
+};</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT + EDUCATION ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title reveal">About Me</h2>
+        <p class="section__sub reveal">Replace the text below with your own story. Keep it honest and simple.</p>
+
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <h3>Why I chose BCA</h3>
+            <p>[Write 2-3 lines: what pushed you towards computer applications? A first program, a game, a teacher?]</p>
+            <h3>What interests me</h3>
+            <p>[Write about the areas of computer science and programming you enjoy, such as web development, problem solving, or databases.]</p>
+            <h3>Learning goals</h3>
+            <p>[Example: get comfortable with C and Python, build 3 projects this year, learn Git properly.]</p>
+            <h3>Career aspirations</h3>
+            <p>[Write where you would like to go next: software developer, data analyst, MCA, or something you are still exploring.]</p>
+          </div>
+
+          <!-- Education timeline -->
+          <div class="reveal">
+            <h3 class="about__edu-title">Education</h3>
+            <ol class="timeline">
+              <li class="timeline__item">
+                <span class="timeline__dot"></span>
+                <h4>Bachelor of Computer Applications (BCA)</h4>
+                <p class="timeline__meta">First Year (current) &middot; Expected graduation: [YEAR]</p>
+                <p>Jain University</p>
+              </li>
+              <li class="timeline__item">
+                <span class="timeline__dot"></span>
+                <h4>[Class 12 / Diploma / Previous qualification]</h4>
+                <p class="timeline__meta">[Board or institution] &middot; [Year of completion]</p>
+                <p>[Stream and percentage or grade, optional]</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <h2 class="section__title reveal">Technical Skills</h2>
+        <p class="section__sub reveal">The bars show how far along I am, not mastery. Use Edit skills to remove what you have not learned yet or change your level.</p>
+
+        <div class="skills__tools reveal">
+          <button class="btn btn--small btn--ghost" id="skills-edit" type="button">Edit skills</button>
+          <button class="btn btn--small btn--ghost" id="skills-reset" type="button" hidden>Reset to default</button>
+        </div>
+        <div class="skills__grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ ACHIEVEMENTS (most important) ============ -->
+    <section class="section achievements" id="achievements">
+      <div class="container">
+        <h2 class="section__title section__title--big reveal">Achievements</h2>
+        <p class="section__sub reveal">Everything below marked <strong>Sample</strong> is a placeholder. Replace it with real achievements, or delete it.</p>
+
+        <div class="achv__stats reveal" id="achv-stats"></div>
+        <div class="filters reveal" id="achv-filters" role="group" aria-label="Filter achievements by category"></div>
+        <div class="achv__grid" id="achv-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <h2 class="section__title reveal">Projects</h2>
+        <p class="section__sub reveal">Ideas for first-year projects. Click a card to see what I learned from it.</p>
+        <div class="projects__grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS ============ -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <h2 class="section__title reveal">Certifications</h2>
+        <p class="section__sub reveal">Sample slots. Add only certificates you have really earned.</p>
+        <div class="certs__grid" id="certs-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ ACTIVITIES ============ -->
+    <section class="section section--alt" id="activities">
+      <div class="container">
+        <h2 class="section__title reveal">Workshops &amp; Activities</h2>
+        <p class="section__sub reveal">A timeline of what I have taken part in. Sample entries are placeholders.</p>
+        <ol class="timeline timeline--wide" id="activities-list"></ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section__title reveal">Contact</h2>
+        <p class="section__sub reveal">Open to internships, study groups, and project collaboration.</p>
+
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <ul class="contact__list">
+              <li><span>Email</span><a href="mailto:your.email@example.com" id="contact-email">your.email@example.com</a></li>
+              <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">linkedin.com/in/your-username</a></li>
+              <li><span>GitHub</span><a href="https://github.com/your-username" target="_blank" rel="noopener">github.com/your-username</a></li>
+              <li><span>Location</span><b>[City, State] (optional)</b></li>
+            </ul>
+          </div>
+
+          <form class="form reveal" id="contact-form" novalidate>
+            <div class="form__row">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name">
+              <small class="form__error" id="e-name"></small>
+            </div>
+            <div class="form__row">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email">
+              <small class="form__error" id="e-email"></small>
+            </div>
+            <div class="form__row">
+              <label for="f-subject">Subject</label>
+              <input id="f-subject" name="subject" type="text">
+              <small class="form__error" id="e-subject"></small>
+            </div>
+            <div class="form__row">
+              <label for="f-message">Message</label>
+              <textarea id="f-message" name="message" rows="5"></textarea>
+              <small class="form__error" id="e-message"></small>
+            </div>
+            <button class="btn btn--primary" type="submit">Open in my email app</button>
+            <p class="form__note" id="form-status" role="status">This site has no server. After checking your details, the button opens your own email app with the message filled in.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> GOWRI. Built with HTML, CSS and JavaScript while learning.</p>
+  </footer>
+
+  <!-- Certificate preview window -->
+  <div class="modal" id="cert-modal" hidden>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="icon-btn modal__close" id="modal-close" type="button" aria-label="Close preview">✕</button>
+      <img id="modal-img" alt="" width="640" height="440">
+      <h3 id="modal-title"></h3>
+      <p id="modal-meta" class="muted"></p>
+      <a id="modal-link" class="btn btn--primary btn--small" target="_blank" rel="noopener" hidden>Open original certificate</a>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="to-top" id="to-top" type="button" aria-label="Back to top" hidden>↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
